@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  background-color: #9a9a9a; /* Твій фірмовий сірий фон[cite: 1] */
+  color: #1d284b; /* Темно-синій текст[cite: 1] */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden; /* Сувора умова ЛР5: повна заборона скролу по ширині[cite: 1, 2] */
+  -webkit-text-size-adjust: 100%;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 12px 10px; /* Трішки зменшили відступи для екрана <576px[cite: 1, 2] */
+  width: 100%;
+}
+
+.mobile-navbar {
+  background-color: #ffffff; /* Чисто біла плашка[cite: 1] */
+  padding: 8px 4px;
+  border-radius: 30px; /* Сильне закруглення[cite: 1] */
+  display: flex;
+  justify-content: space-evenly; /* Рівномірно розподіляє кнопки всередині, щоб вони не вилазили */
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  width: 100%;
+}
+
+.mobile-navbar a {
+  color: #1d284b;
+  text-decoration: none;
+  font-size: 12px; /* Чітко за умовою ЛР: не менше 12px[cite: 1, 2] */
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 20px;
+  white-space: nowrap; /* Забороняє тексту посилань негарно переноситись */
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+/* Підсвічування поточної активної сторінки[cite: 1] */
+.mobile-navbar a.active {
+  background-color: #4f709c; /* Твій синій колір[cite: 1] */
+  color: #ffffff;
+}
+
+.main-content {
+  width: 100%;
+  padding: 10px 12px; /* Безпечні бічні відступи для смартфонів[cite: 2] */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-name {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1d284b;
+  margin-left: 4px;
+  margin-bottom: 2px;
+}
+
+.hero-role {
+  font-size: 16px;
+  color: #1d284b;
+  margin-left: 4px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* Біла плашка контенту (Більше нікуди не зсувається) */
+.white-card {
+  background-color: #ffffff; /* Сніжно-білі плашки[cite: 1] */
+  border-radius: 24px; /* Закруглені кути як в ЛР1[cite: 1] */
+  padding: 22px 16px;
+  margin-bottom: 20px;
+  width: 100%; /* Займає рівно доступну ширину екрана */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1d284b;
+  margin-bottom: 15px;
+}
+
+.paragraph-text {
+  font-size: 13px; /* Читабельний розмір[cite: 2] */
+  line-height: 1.6;
+  color: #1d284b;
+  text-align: justify;
+  word-wrap: break-word; /* Безпечний перенос довгих слів */
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* Безпечна відстань між кнопками[cite: 1, 2] */
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  height: 50px; /* Зручно для натискання пальцем[cite: 1, 2] */
+  line-height: 50px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 12px;
+}
+
+.btn-blue {
+  background-color: #4f709c; /* Твій синій колір[cite: 1] */
+  color: #ffffff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #1d284b;
+  border: 1.5px solid #1d284b;
+}
+
+.media-box-container {
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+.media-placeholder-bg {
+  width: 100%;
+  height: 200px;
+  background-color: #cbd5e1;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #475569;
+  font-weight: 500;
+  text-align: center;
+  padding: 0 10px;
+}
+
+/* Вертикальний стек проєктів */
+.projects-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.project-item-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  width: 100%;
+}
+
+.project-img-stub {
+  height: 140px;
+  background-color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #64748b;
+  width: 100%;
+}
+
+.project-body {
+  padding: 15px;
+  color: #1d284b;
+}
+
+.project-title {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.badge {
+  font-size: 11px;
+  background-color: #f1f5f9;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.arrow {
+  font-size: 16px;
+  font-weight: bold;
+  color: #4f709c;
+}
+
+.orange-badge {
+  background-color: #ffeaa7;
+  color: #d63031;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.phone-clickable {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: bold;
+  color: #4f709c;
+  text-decoration: none;
+  margin: 5px 0;
+  padding: 5px 0;
+}
+
+.short-mobile-form {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.input-field {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #1d284b;
+  background-color: #ffffff;
+}
+
+.footer {
+  border-top: 1px solid #b3b3b3;
+  padding: 20px 12px;
+  margin-top: auto; /* Завжди притиснутий до низу сторінки */
+  width: 100%;
+  background-color: #9a9a9a;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #1d284b;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.footer-col a {
+  display: block;
+  color: #1d284b;
+  text-decoration: none;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.copyright {
+  font-size: 10px;
+  color: #1d284b;
+  text-align: center;
+  opacity: 0.8;
+}

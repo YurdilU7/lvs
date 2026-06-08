@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dima Yurdyk | Contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="mobile-navbar">
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <div class="media-box-container" style="margin-top: 10px">
+        <div class="media-placeholder-bg" style="height: 160px">
+          [ Фото з друзями: image_065cdb.png ]
+        </div>
+      </div>
+
+      <div class="white-card">
+        <div class="orange-badge">CONTACT ME[cite: 1]</div>
+
+        <p class="paragraph-text" style="font-weight: bold; margin-bottom: 5px">
+          korboss220606@gmail.com[cite: 1]
+        </p>
+
+        <!-- Обов'язкова умова ЛР5: Активний номер телефону (посилання) -->
+        <a href="tel:+917011694519" class="phone-clickable"
+          >+91 7011694519[cite: 1]</a
+        >
+
+        <p
+          class="paragraph-text"
+          style="opacity: 0.6; font-size: 11px; margin-bottom: 15px"
+        >
+          📍 New Delhi, Odesa[cite: 1]
+        </p>
+
+        <!-- Обов'язкова умова ЛР5: Коротка форма із увімкненим автозаповненням -->
+        <form
+          class="short-mobile-form"
+          autocomplete="on"
+          id="mobileContactForm"
+        >
+          <input
+            type="text"
+            class="input-field"
+            name="buyer-name"
+            autocomplete="name"
+            placeholder="Твоє ім'я"
+            required
+          />
+          <input
+            type="email"
+            class="input-field"
+            name="buyer-email"
+            autocomplete="email"
+            placeholder="Твій Email"
+            required
+          />
+          <button
+            type="submit"
+            class="btn btn-blue"
+            style="height: 44px; line-height: 44px"
+          >
+            Надіслати
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html">Home</a><a href="index.html">About Me</a>
+        </div>
+        <div class="footer-col">
+          <a href="projects.html">Projects</a><a href="#">Linktree</a>
+        </div>
+      </div>
+      <div class="copyright">
+        Copyrights © Garvit Singh | All Rights Reserved[cite: 1]
+      </div>
+    </footer>
+
+    <script>
+      // Проста обробка події відправки форми без використання поп-апів
+      document
+        .getElementById("mobileContactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert("Дані успішно надіслано за допомогою автозаповнення!");
+          this.reset();
+        });
+    </script>
+  </body>
+</html>
